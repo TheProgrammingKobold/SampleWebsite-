@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+<title id="title">C++ language illustration</title><desc id="desc">A stylized blue processor chip with circuit traces and a C++ symbol.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202a33"/><stop offset="1" stop-color="#12191f"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#a6d4f7"/><stop offset="1" stop-color="#397db5"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5b7485" stroke-opacity=".22"/></pattern>
+</defs>
+<rect width="640" height="520" fill="url(#bg)"/><rect width="640" height="520" fill="url(#grid)"/>
+<g fill="none" stroke="#65a9df" stroke-width="4" stroke-linecap="round" opacity=".65">
+ <path d="M70 120H175V175H215 M570 120H465V175H425 M70 400H175V345H215 M570 400H465V345H425"/>
+ <path d="M320 45V125 M320 395V475 M85 260H185 M455 260H555"/>
+</g>
+<g fill="#a6d4f7"><circle cx="70" cy="120" r="7"/><circle cx="570" cy="120" r="7"/><circle cx="70" cy="400" r="7"/><circle cx="570" cy="400" r="7"/><circle cx="320" cy="45" r="7"/><circle cx="320" cy="475" r="7"/></g>
+<rect x="190" y="130" width="260" height="260" rx="28" fill="#18242d" stroke="url(#blue)" stroke-width="7"/>
+<rect x="215" y="155" width="210" height="210" rx="18" fill="#263946" stroke="#527c99" stroke-width="2"/>
+<g stroke="#65a9df" stroke-width="5" stroke-linecap="round">
+ <path d="M230 105V130 M270 105V130 M310 105V130 M350 105V130 M390 105V130 M430 105V130"/>
+ <path d="M230 390V415 M270 390V415 M310 390V415 M350 390V415 M390 390V415 M430 390V415"/>
+ <path d="M165 175H190 M165 215H190 M165 255H190 M165 295H190 M165 335H190"/>
+ <path d="M450 175H475 M450 215H475 M450 255H475 M450 295H475 M450 335H475"/>
+</g>
+<text x="320" y="282" text-anchor="middle" fill="#e9f5ff" font-family="Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-8">C++</text>
+<text x="320" y="325" text-anchor="middle" fill="#a6d4f7" font-family="monospace" font-size="13" letter-spacing="4">CONTROL / SPEED</text>
+<g fill="#a6d4f7" font-family="monospace" font-size="16" opacity=".8"><text x="45" y="83">MEMORY</text><text x="480" y="455">SYSTEMS</text></g>
+</svg>

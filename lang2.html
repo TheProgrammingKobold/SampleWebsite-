@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about C++, a flexible and high-performance programming language.">
+  <title>C++ | Code Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cpp-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span> Code Notes</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="lang1.html">Rust</a>
+      <a class="active" href="lang2.html">C++</a>
+    </nav>
+  </header>
+
+  <main class="detail-main">
+    <a class="back-link" href="index.html">← Back to both languages</a>
+    <section class="detail-hero">
+      <div>
+        <p class="eyebrow">Language 02 / Control & flexibility</p>
+        <h1>C++<span class="title-period">.</span></h1>
+        <p class="detail-lead">A flexible language for software where performance and control matter.</p>
+        <p>C++ is a general-purpose programming language created by Bjarne Stroustrup, with its first version appearing in 1985. It builds on the foundations of C and adds features such as classes, templates, and other tools for organizing complex programs.</p>
+      </div>
+      <img class="detail-image" src="cpp.svg" alt="Original C++-inspired processor and code illustration">
+    </section>
+
+    <section class="content-columns">
+      <article class="content-panel">
+        <p class="eyebrow">01 / What makes it different?</p>
+        <h2>Low-level control, high-level tools</h2>
+        <p>C++ gives programmers control over memory and system resources while also supporting abstractions that make large applications easier to organize. Developers can choose different programming styles, including procedural, object-oriented, and generic programming.</p>
+        <p>Its flexibility is powerful, but it also means developers need to understand resource management and avoid common pitfalls.</p>
+      </article>
+      <article class="content-panel">
+        <p class="eyebrow">02 / Where is it used?</p>
+        <h2>A broad range of applications</h2>
+        <ul class="feature-list">
+          <li>Game engines and high-performance games</li>
+          <li>Desktop applications and creative software</li>
+          <li>Browsers, databases, and other large systems</li>
+          <li>Simulation, graphics, and embedded software</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="code-panel">
+      <div class="code-panel-heading"><span>HELLO WORLD</span><span>main.cpp</span></div>
+      <pre><code><span class="code-purple">#include</span> &lt;iostream&gt;
+
+<span class="code-purple">int</span> main() {
+    std::cout &lt;&lt; <span class="code-orange">"Hello, world!"</span> &lt;&lt; std::endl;
+    <span class="code-purple">return</span> 0;
+}</code></pre>
+      <p>This program writes a message to standard output. C++ source files commonly use the <code>.cpp</code> extension.</p>
+    </section>
+
+    <section class="pros-cons">
+      <div><h3 class="positive">Strengths</h3><p>High performance, fine-grained control, mature tooling, and a huge collection of libraries and existing code.</p></div>
+      <div><h3 class="caution">Trade-offs</h3><p>Its flexibility and long history create complexity. Manual resource management can lead to bugs if used carelessly.</p></div>
+    </section>
+
+    <a class="next-page" href="lang1.html"><span><small>COMPARE AGAIN</small><strong>Return to Rust →</strong></span><span class="next-symbol">01</span></a>
+  </main>
+  <footer><span>Code Notes</span><a href="index.html">Return to home ↑</a></footer>
+</body>
+</html>

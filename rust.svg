@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+<title id="title">Rust language illustration</title><desc id="desc">A stylized orange gear and friendly crab-like mascot against a dark technical background.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#252b2e"/><stop offset="1" stop-color="#14191c"/></linearGradient>
+ <linearGradient id="orange" x2="1" y2="1"><stop stop-color="#ffad7e"/><stop offset="1" stop-color="#d84d25"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#526168" stroke-opacity=".2"/></pattern>
+</defs>
+<rect width="640" height="520" fill="url(#bg)"/><rect width="640" height="520" fill="url(#grid)"/>
+<circle cx="320" cy="260" r="190" fill="none" stroke="#f07845" stroke-opacity=".18" stroke-width="2" stroke-dasharray="7 13"/>
+<g transform="translate(320 258)">
+ <g fill="url(#orange)">
+  <rect x="-24" y="-190" width="48" height="76" rx="10"/><rect x="-24" y="114" width="48" height="76" rx="10"/>
+  <rect x="-190" y="-24" width="76" height="48" rx="10"/><rect x="114" y="-24" width="76" height="48" rx="10"/>
+  <rect x="-24" y="-190" width="48" height="76" rx="10" transform="rotate(45)"/><rect x="-24" y="-190" width="48" height="76" rx="10" transform="rotate(90)"/><rect x="-24" y="-190" width="48" height="76" rx="10" transform="rotate(135)"/>
+ </g>
+ <circle r="140" fill="none" stroke="url(#orange)" stroke-width="25"/>
+ <circle r="111" fill="#1b2226" stroke="#f8a077" stroke-width="3"/>
+ <path d="M-75 25 Q-92 -50 -42 -78 Q0 -103 42 -78 Q92 -50 75 25 Q53 75 0 82 Q-53 75 -75 25Z" fill="url(#orange)"/>
+ <path d="M-58 -37 Q-88 -78 -112 -69 M58 -37 Q88 -78 112 -69" fill="none" stroke="#ffad7e" stroke-width="13" stroke-linecap="round"/>
+ <path d="M-77 27 L-120 54 L-102 74 M77 27 L120 54 L102 74" fill="none" stroke="#f07845" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+ <ellipse cx="-28" cy="-24" rx="10" ry="15" fill="#182023"/><ellipse cx="28" cy="-24" rx="10" ry="15" fill="#182023"/>
+ <path d="M-23 25 Q0 45 23 25" fill="none" stroke="#542a20" stroke-width="6" stroke-linecap="round"/>
+ <path d="M-14 55 L-30 85 M14 55 L30 85" stroke="#f8a077" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g fill="#f8a077" font-family="monospace" font-size="17" opacity=".8"><text x="42" y="78">OWNERSHIP</text><text x="454" y="430">BORROWING</text></g>
+<g fill="none" stroke="#f07845" stroke-opacity=".5"><path d="M55 95H150L185 130"/><path d="M590 410H480L445 375"/></g>
+</svg>
